@@ -1,7 +1,7 @@
 import java.util.Locale;
 
 // TODO 4 (Bajo Acoplamiento por Constructor): Validar usando validador y notificar usando notificación.
-// Si no es válida, retornar "Reserva invalida: " + reserva.getCodigo().
+// Si no es válida, retornar "Reserva invalida: " + reserva.getCodigo()....
 // Si es válida, retornar notificacion.enviar(codigo + " - " + huésped + " ($" + total con 2 decimales + ")").
 public class GestorReservas {
     private final ValidadorReserva validador;
